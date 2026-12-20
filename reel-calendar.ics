@@ -6,12 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Reel 剧集更新
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:ep-3846223-2026-12-19T00:30:00+00:00@reel-app
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:KERORO☆丨S1E12
-DESCRIPTION:Love! What Is Love? / Inhabit the Stars丨30分钟\n■■■■■■■■■■■■ 12/1
- 2
-URL:https://www.tvmaze.com/shows/94848/keroro
+UID:refresh-note@reel-app
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Reel Calendar 已更新
+DESCRIPTION:此ICS文件由Reel应用自动生成。\n请通过Reel应用添加关注的剧集以获取个性化日历更新。\n将关注列表同步到 watch
+ list.json 后，GitHub Actions 会生成真实追剧日程。
 END:VEVENT
 END:VCALENDAR
