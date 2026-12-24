@@ -6,11 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Reel 剧集更新
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:refresh-note@reel-app
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Reel Calendar 已更新
-DESCRIPTION:此ICS文件由Reel应用自动生成。\n请通过Reel应用添加关注的剧集以获取个性化日历更新。\n将关注列表同步到 watch
- list.json 后，GitHub Actions 会生成真实追剧日程。
+UID:ep-3870907-2027-01-09T00:30:00+00:00@reel-app
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:KERORO☆丨S1E13
+DESCRIPTION:Gulp?! The Great Space Ninja Showdown Forbidden Plan?! / The Bi
+ g\, Bigger\, Biggest Major Operation丨30分钟\n■■■■■■■■■■■■■ 13/13
+URL:https://www.tvmaze.com/shows/94848/keroro
 END:VEVENT
 END:VCALENDAR
